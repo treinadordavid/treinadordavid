@@ -8,6 +8,5 @@ Consultoria em treinamento personalizado.
 
 - 🌐 [Site e links](https://treinadordavid.com/links)
 - 📸 [Instagram — @treinadordavid1](https://www.instagram.com/treinadordavid1)
-- ▶️ [YouTube — @TreinadorDavidOficial](https://www.youtube.com/@TreinadorDavidOficial)
-- 📘 [Facebook — coachdavidtreinador](https://www.facebook.com/coachdavidtreinador)
+- ▶️ [YouTube — @treinadordavid1](https://www.youtube.com/@treinadordavid1)
 - 𝕏 [X — @Treinadordavid1](https://x.com/Treinadordavid1)
